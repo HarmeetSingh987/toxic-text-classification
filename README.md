@@ -49,3 +49,29 @@ The project focuses on six toxicity categories:
 - Real-time toxic text detection.
 - Extension to speech transcripts and public statements.
 - Improved classification performance.
+
+## Dataset Information
+
+This project uses the Jigsaw Toxic Comment Classification dataset.
+
+The training dataset is provided in CSV format (`train.csv`).
+
+The dataset contains text comments and six toxicity labels:
+- toxic
+- severe_toxic
+- obscene
+- threat
+- insult
+- identity_hate
+
+**Note:** The dataset is not included in this repository. Download it separately and upload `train.csv` when running the notebook in Google Colab.
+
+## How to Run the Project
+
+1. Clone or download this GitHub repository.
+2. Open `CommentClassificationProject.ipynb` in Google Colab.
+3. Upload the required `train.csv` dataset when prompted.
+4. Install the required Python libraries.
+5. Run the notebook cells sequentially.
+
+
